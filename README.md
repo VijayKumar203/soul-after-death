@@ -1,4 +1,4 @@
-# Beyond the Last Breath — Animated Edition
+# Beyond the Last Breath
 
 A responsive, animated, single-page educational website exploring deep sleep, the soul after death, the Bhagavad Gītā, Hindu philosophical and Puranic perspectives, karma, rebirth, moksha and the fourteen lokas.
 
