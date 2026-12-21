@@ -30,6 +30,6 @@ No framework, package installation or build step is required. Google Fonts are l
 
 Upload all three website files (`index.html`, `styles.css`, `script.js`) to a static hosting service such as GitHub Pages, Netlify or Vercel. Keep them in the same directory.
 
-## Content and editorial note
+## Content and Editorial note
 
 The site distinguishes scientific descriptions of sleep from religious/philosophical teachings about the afterlife. The Bhagavad Gītā section summarizes selected verses (2.22, 8.6, 8.15–16, 9.21, 9.25, 15.8, 16.1–6 and 16.21) and links to translations. It identifies Garuda Purana material as a Puranic narrative and explains that the fourteen-loka list is a traditional schema whose names can vary across texts. The site does not present claims about the afterlife as scientifically proven.
